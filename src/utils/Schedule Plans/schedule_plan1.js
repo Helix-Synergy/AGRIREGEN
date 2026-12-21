@@ -1,7 +1,6 @@
 // import breakfast from '../../assets/schedule icons/breakfast.webp';
 // import refreshment from '../../assets/schedule icons/';
-// import registration from '../../assets/schedule icons/registration.webp';
-// import profile_img from "../../assets/schedule icons/profile_img.webp"
+// // import profile_img from "../../assets/schedule icons/profile_img.webp"
 
 
 // const schedule_plan1 = [

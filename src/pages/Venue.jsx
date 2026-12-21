@@ -2,7 +2,6 @@ import React, { Suspense } from "react";
 import { MapPin } from "lucide-react";
 import { banner_style } from "../Styles/styles";
 import VenueMap from "../components/ui/VenueMap";
-import venue from "../assets/Images1/venue1.webp"
 const Venue = () => {
   return (
     <section className="w-full  mx-auto justify-center items-center text-center">
@@ -70,27 +69,3 @@ const Venue = () => {
 
 export default Venue;
 
-
-
-
-
-  {/* <h1 className="my-8 text-2xl md:text-3xl text-center">Places to visit near the Venue</h1>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 justify-center gap-4 md:px-12 w-full md:mb-8 mb-2">
-          {visit_places.map((item, index) => (
-            <div key={index} className="flex gap-2 flex-col px-4 text-left items-start">
-              <img
-                src={item.image}
-                alt={item.name}
-                loading="lazy"
-                className="h-28 w-full sm:w-44 object-cover rounded-xl"
-              />
-              <h1 className="text-sm md:text-[16px] font-normal leading-tight">
-                {item.name}
-              </h1>
-              <p className="text-sm md:text-[16px] leading-tight flex flex-row font-normal items-center text-one">
-                <MapPin size={16} className="mr-1" /> {item.km}km
-              </p>
-            </div>
-          ))}
-        </div> */}
