@@ -343,10 +343,13 @@ const presentationOptions =[
           {loading ? "Submitting..." : "Submit Abstract"}
         </button>
 
-        <button className="bg-one ml-2 px-4 py-2 rounded">
-          <a href="" download className="text-white">
-            Download Demo Abstract
-          </a>
+        <button
+          type="button"
+          disabled
+          title="A demo abstract file has not been published yet."
+          className="bg-gray-400 text-white ml-2 px-4 py-2 rounded cursor-not-allowed"
+        >
+          Demo Abstract Coming Soon
         </button>
       </form>
     </div>
