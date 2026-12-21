@@ -1,7 +1,6 @@
 import React, { useState, useRef, useEffect } from "react";
 import axios from "axios";
 import { banner_style } from "../Styles/styles";
-import contact from "../assets/Images1/contact.webp";
 
 const ContactForm = () => {
   const [form, setForm] = useState({
