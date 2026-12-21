@@ -1,18 +1,10 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import {
-  Brain,
-  HeartPulse,
-  SmilePlus,
-  Dna,
-  Video,
   Globe,
-  Biohazard,
-  Radiation,
   Star,
   User,
   BookOpen,
-  Stethoscope,
   PackageSearch,
   Rocket,
 } from "lucide-react";
