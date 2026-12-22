@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will AGRIREGEN-2027 take place?",
     answer:
-      "AGRIREGEN-2027 will be held on Apr 26–27, 2027, in Barcelona, Spain.",
+      "AGRIREGEN-2027 will be held on April 26–27, 2027, in Barcelona, Spain",
   },
   {
     question: "What are the highlights of AGRIREGEN-2027?",
